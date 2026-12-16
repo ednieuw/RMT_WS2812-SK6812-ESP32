@@ -7,7 +7,7 @@ here: https://github.com/ednieuw/EdSoftLED
 <br>
 <br>
 <br>
-### This page is retired.
+## This page is retired.
 <br>
 <br>
 <br>
